@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{Your Name} — Professional Profile</title>
+  <title>Nhut Tran — My Profile</title>
   <meta name="description" content="Professional profile and portfolio." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,7 +18,8 @@
     nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
     .brand{display:flex;align-items:center;gap:10px;font-weight:800}
     .dot{width:10px;height:10px;border-radius:999px;background:linear-gradient(135deg,var(--brand),var(--accent));box-shadow:0 0 0 6px var(--ring)}
-    .navlinks{display:flex;gap:16px;flex-wrap:wrap}
+    .navlinks{display:flex;gap:16px;flex-wrap:nowrap;align-items:center}
+    .navlinks a{display:flex;align-items:center}
     .btn{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(15,23,42,.12);background:linear-gradient(180deg,#ffffff,#f7faff);padding:10px 14px;border-radius:12px;color:var(--fg)}
     .card{background:linear-gradient(180deg,#ffffff,#f7faff);border:1px solid rgba(15,23,42,.08);border-radius:18px;padding:24px;margin-bottom:20px}
     h1{font-size:34px;line-height:1.15;margin:0 0 12px}
@@ -30,6 +31,8 @@
     .item h3{margin:0 0 4px;font-size:16px}
     footer{border-top:1px solid rgba(15,23,42,.12);padding:18px 0;color:var(--muted)}
     @media (max-width:980px){.container{padding:18px}}
+    .video-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+    iframe{width:100%;aspect-ratio:16/9;border-radius:12px;border:none}
   </style>
 </head>
 <body>
@@ -41,6 +44,7 @@
           <a href="#about">About</a>
           <a href="#experience">Experience</a>
           <a href="#contact">Info</a>
+          <a href="#hobbies">Hobbies</a>
           <a class="btn" href="#" id="downloadCV" title="Download CV">Download CV</a>
         </div>
       </nav>
@@ -52,7 +56,6 @@
       <div class="card">
         <h2>About</h2>
         <p class="lead">Results-oriented Senior QA Engineer with over 10 years of experience in software testing and quality assurance. Proven ability to lead cross-functional teams to deliver high-quality software on time and within budget. Expertise in test planning, execution, regression testing, requirement analysis, and defect management. Experienced in web, mobile, API, and performance testing (JMeter, Postman) with some exposure to test automation using Playwright and TypeScript, focusing primarily on manual and regression testing for complex systems.</p>
-        <p class="lead"></p>
       </div>
     </section>
 
@@ -73,19 +76,16 @@
         <div class="item">
           <h3>Senior QA Engineer · FPT Software</h3>
           <div class="lead">2024 - Present</div>
-          <p class="lead">
-            <ul class="lead" style="margin:0 0 8px 16px">
+          <ul class="lead" style="margin:0 0 8px 16px">
             <li>Focused on Smart Lock application</li>
             <li>Developing new features for the Smart Lock application</li>
             <li>Performing regression testing</li>
-              </ul>
-</p>
+          </ul>
         </div>
         <div class="item">
           <h3>Senior QA Engineer · GeoComply</h3>
           <div class="lead">2022 - 2023</div>
-          <p class="lead">
-            <ul class="lead" style="margin:0 0 8px 16px">
+          <ul class="lead" style="margin:0 0 8px 16px">
             <li>Primary testing on web application (Data pipeline, Report Analysis, Integration)</li>
             <li>API testing</li>
             <li>Migration testing</li>
@@ -93,13 +93,20 @@
             <li>Requirement clarification and suggestion to Project Manager</li>
             <li>Give solution to developers</li>
             <li>Biweekly demo to Project Manager</li>
-
-
-
-
-              </ul>
-</p>
+          </ul>
         </div>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">Expertise</h3>
+        <ul class="lead" style="margin-left:16px">
+          <li>Mobile Testing</li>
+          <li>Web App Testing</li>
+          <li>API Testing</li>
+          <li>Regression Testing</li>
+          <li>Performance Testing</li>
+          <li>Test Planning</li>
+          <li>Test Automation</li>
+        </ul>
       </div>
       <div class="card">
         <h3 style="margin-top:0">Education & Certifications</h3>
@@ -112,13 +119,23 @@
         </ul>
       </div>
     </section>
+
+    <section id="hobbies" class="section">
+      <div class="card">
+        <h2>Hobbies & Travel</h2>
+        <p class="lead">Outside of work, I enjoy traveling and exploring new cultures. Here are some clips from my tours shared on YouTube:</p>
+        <div class="video-grid">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/7Fkv2O27Un0?si=n31MjdwNPWIsvxrp" title="My Tour" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/K2H5an4IO0U?si=enKsX56-ZhJeeaHZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
     <div class="container">
       <div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap">
         <span>© <span id="year"></span> Nhut Tran. All rights reserved.</span>
-
       </div>
     </div>
   </footer>
@@ -127,7 +144,7 @@
     document.getElementById('year').textContent = new Date().getFullYear();
     document.getElementById('downloadCV').addEventListener('click', function(e){
       e.preventDefault();
-      const url = '#'; // Add your CV PDF link
+      const url = 'https://drive.google.com/file/d/1uUm-PRZFGFC88wtjS-Fww2GXb0T3dFmr/view?usp=sharing'; // Add your CV PDF link
       if(url === '#') alert('Please update the CV PDF link in the script (variable url).');
       else window.open(url, '_blank');
     });
