@@ -1,17 +1,136 @@
-<!doctype html>
-<html lang="vi">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>FastAPI Starter</title>
-    <link rel="stylesheet" href="/static/style.css" />
-  </head>
-  <body>
-    <main class="container">
-      <h1>Xin chao NhutTDM</h1>
-      <p>Day la starter FastAPI. Moi truong dang chay: <strong>{{ env }}</strong></p>
-      <p>Health check: <code>/healthz</code></p>
-      <p>Trien khai nhanh nhat: <strong>AWS App Runner</strong>. Nang cao: <strong>Kubernetes (EKS)</strong>.</p>
-    </main>
-  </body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{Your Name} — Professional Profile</title>
+  <meta name="description" content="Professional profile and portfolio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f7fbff;--card:#ffffff;--fg:#0e1621;--muted:#4a5b6d;--brand:#2563eb;--accent:#06b6d4;--ring:rgba(37,99,235,.25)}
+    *{box-sizing:border-box} html,body{margin:0}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,#f7fbff,#eaf2ff);color:var(--fg);line-height:1.65}
+    a{color:var(--brand);text-decoration:none} a:hover{text-decoration:underline}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    header{position:sticky;top:0;backdrop-filter:saturate(140%) blur(10px);background:rgba(255,255,255,.7);border-bottom:1px solid rgba(15,23,42,.12);z-index:50}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800}
+    .dot{width:10px;height:10px;border-radius:999px;background:linear-gradient(135deg,var(--brand),var(--accent));box-shadow:0 0 0 6px var(--ring)}
+    .navlinks{display:flex;gap:16px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(15,23,42,.12);background:linear-gradient(180deg,#ffffff,#f7faff);padding:10px 14px;border-radius:12px;color:var(--fg)}
+    .card{background:linear-gradient(180deg,#ffffff,#f7faff);border:1px solid rgba(15,23,42,.08);border-radius:18px;padding:24px;margin-bottom:20px}
+    h1{font-size:34px;line-height:1.15;margin:0 0 12px}
+    .lead{color:var(--muted)}
+    .section{padding:28px 0}
+    .section h2{font-size:24px;margin:0 0 14px}
+    .timeline{border-left:2px dashed rgba(255,255,255,.12);padding-left:18px}
+    .item{margin-bottom:16px}
+    .item h3{margin:0 0 4px;font-size:16px}
+    footer{border-top:1px solid rgba(15,23,42,.12);padding:18px 0;color:var(--muted)}
+    @media (max-width:980px){.container{padding:18px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand"><span class="dot"></span> Nhut Tran</div>
+        <div class="navlinks">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Info</a>
+          <a class="btn" href="#" id="downloadCV" title="Download CV">Download CV</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="section">
+      <div class="card">
+        <h2>About</h2>
+        <p class="lead">Results-oriented Senior QA Engineer with over 10 years of experience in software testing and quality assurance. Proven ability to lead cross-functional teams to deliver high-quality software on time and within budget. Expertise in test planning, execution, regression testing, requirement analysis, and defect management. Experienced in web, mobile, API, and performance testing (JMeter, Postman) with some exposure to test automation using Playwright and TypeScript, focusing primarily on manual and regression testing for complex systems.</p>
+        <p class="lead"></p>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="card">
+        <h2>Info</h2>
+        <ul class="lead" style="margin:0 0 8px 16px">
+          <li>Location: Ho Chi Minh City</li>
+          <li>Email: <a href="mailto:{email}">nhuttran91@gmail.com</a></li>
+          <li>LinkedIn: <a href="{linkedin}" target="_blank">https://www.linkedin.com/in/nhut-tran-8297a0a8/</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <h2>Experience</h2>
+      <div class="card timeline">
+        <div class="item">
+          <h3>Senior QA Engineer · FPT Software</h3>
+          <div class="lead">2024 - Present</div>
+          <p class="lead">
+            <ul class="lead" style="margin:0 0 8px 16px">
+            <li>Focused on Smart Lock application</li>
+            <li>Developing new features for the Smart Lock application</li>
+            <li>Performing regression testing</li>
+              </ul>
+</p>
+        </div>
+        <div class="item">
+          <h3>Senior QA Engineer · GeoComply</h3>
+          <div class="lead">2022 - 2023</div>
+          <p class="lead">
+            <ul class="lead" style="margin:0 0 8px 16px">
+            <li>Primary testing on web application (Data pipeline, Report Analysis, Integration)</li>
+            <li>API testing</li>
+            <li>Migration testing</li>
+            <li>Performance testing using tool as JMeter</li>
+            <li>Requirement clarification and suggestion to Project Manager</li>
+            <li>Give solution to developers</li>
+            <li>Biweekly demo to Project Manager</li>
+
+
+
+
+              </ul>
+</p>
+        </div>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">Education & Certifications</h3>
+        <ul class="lead" style="margin-left:16px">
+          <li>Bachelor of Computer Science, University of Science — 2015</li>
+          <li>Diploma of Information Technology, NIIT - Hoa Sen University — 2012</li>
+          <li>Scrum master certification</li>
+          <li>Time Management certification</li>
+          <li>ISTQB Foundation</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap">
+        <span>© <span id="year"></span> Nhut Tran. All rights reserved.</span>
+
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('downloadCV').addEventListener('click', function(e){
+      e.preventDefault();
+      const url = '#'; // Add your CV PDF link
+      if(url === '#') alert('Please update the CV PDF link in the script (variable url).');
+      else window.open(url, '_blank');
+    });
+  </script>
+</body>
 </html>
